@@ -1,6 +1,7 @@
 import "./App.css";
 import React from "react";
-import Todo from "./Todo";
+//import Todo from "./Todo";
+import TabForm from "./Tabs/TabForm";
 // import Header from './Header';
 // import ImageSlider from './ImageSlider';
 
@@ -12,7 +13,8 @@ function App() {
       
       {/* <Header countr = {country} />
       <ImageSlider/> */}
-<Todo/>
+{/* <Todo/> */}
+<TabForm/>
     </div>
   );
 }
