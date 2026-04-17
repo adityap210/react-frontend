@@ -1,6 +1,6 @@
 import React from "react";
 
-const Interests = ({ data, setData }) => {
+const Interests = ({ data, setData , error }) => {
   const { interests } = data;
 
   const handleDataChange = (e, name) => {
@@ -49,6 +49,7 @@ console.log(interests)
           JavaScript
         </label>
       </div>
+      {error.interests && <span className="color-red block font-small" >{error.interests}</span>}
     </div>
   );
 };
